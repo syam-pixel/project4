@@ -3,7 +3,8 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage":"https://github.com/syam-pixel/project4.git",
+  "homepage": "https://syam-pixel.github.io/project5",
+ 
   "scripts": {
     "dev": "vite",
     "build": "vite build",
